@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "package_version": "1.0.0",
+  "files": {
+    "config/evaluation_config.json": {
+      "bytes": 1698,
+      "sha256": "3be0a44e535cfc90f15685b35d7d3f26d264e6c5f38db60443e3ee586e2b893e"
+    },
+    "config/evaluation_split_manifest.json": {
+      "bytes": 349,
+      "sha256": "1b622a76dde4bfa29eb485b5d15afd6ee1a5d2824ac35f10dc76e1c18f0dbf7d"
+    },
+    "config/hybrid_weights.json": {
+      "bytes": 99,
+      "sha256": "1bc4d09e3b49f0d0f794032c04c40c5aa71ff8b506ed51473899da4be0d32b1a"
+    },
+    "config/input_contract.json": {
+      "bytes": 676,
+      "sha256": "e08c54825ed4af8d00bb9f1655fe6f4463efd518164f3834162722ac6618e150"
+    },
+    "config/model_metadata.json": {
+      "bytes": 1746,
+      "sha256": "e1188124ab06313c01fbde4b4c8939e2455f441faa502684bd9bac2966f10b14"
+    },
+    "config/no_match_config.json": {
+      "bytes": 555,
+      "sha256": "9371fcab92292aad4b5009f3498122a984ec4dec42dda9a9d5e4e2fd507bdc8f"
+    },
+    "config/output_contract.json": {
+      "bytes": 782,
+      "sha256": "a9adc97d337f314036054044152139041e897249b2ee4b917062eaa024898320"
+    },
+    "config/ranking_config.json": {
+      "bytes": 291,
+      "sha256": "7da8ab0641b9ead49af61ce701c57e724200e5e7d1c662b98b687834021815a5"
+    },
+    "config/score_normalization_config.json": {
+      "bytes": 41457,
+      "sha256": "cc2e3d5f223d3b723b5ecc5fcf8c1b7a38f2b9be7a8555b28847344ef2e9bb51"
+    },
+    "config/skill_matching_config.json": {
+      "bytes": 179821,
+      "sha256": "d2eeae90543c7390e9b61ea7932480a0a6b53544a84c18c51d0423bffb6eed56"
+    },
+    "config/wp1_wp2_compatibility.json": {
+      "bytes": 3486,
+      "sha256": "20165a066d53411baadf0e2f08a2a2507c3d00bb5be5ace6241852b47beb88cf"
+    },
+    "data/job_ids.json": {
+      "bytes": 19842,
+      "sha256": "40d11b62713b52351cbd47ea6bba110f31e60d21a87f9e433becaee3681e0da2"
+    },
+    "data/job_profiles.json": {
+      "bytes": 15954845,
+      "sha256": "1a57a68dd8de7e8210dca765bdfc927f4e349bbc7967fb53bd28a6770a619f98"
+    },
+    "src/careermatch_wp3/__init__.py": {
+      "bytes": 314,
+      "sha256": "0072d7eb208cef03d6b9c1165062a80dcae58a67b08f776c390daafb19e41406"
+    },
+    "src/careermatch_wp3/ablation_study.py": {
+      "bytes": 587,
+      "sha256": "534d46bb81a0f6f92b14c2811e72cd0e7ef31148d758e667f4d8b431f31c0702"
+    },
+    "src/careermatch_wp3/career_match.py": {
+      "bytes": 10039,
+      "sha256": "f1fef698297e16217bfb0c2a9a14e815cb56b747a350043be76677ee5b634564"
+    },
+    "src/careermatch_wp3/education_matching.py": {
+      "bytes": 1116,
+      "sha256": "12a864d220212445fb5e70504dff7204b495bca69974f8464e0d64bbd864eb40"
+    },
+    "src/careermatch_wp3/error_analysis.py": {
+      "bytes": 671,
+      "sha256": "0084af27ed56056c01e68f64c270f541d0c2424c98a61c69bea50f01ec0b4958"
+    },
+    "src/careermatch_wp3/evaluation.py": {
+      "bytes": 1728,
+      "sha256": "42efa531df098dabedac474effdb52f3f6fdc6ef71322a35b286ac9408f36e80"
+    },
+    "src/careermatch_wp3/experience_matching.py": {
+      "bytes": 1159,
+      "sha256": "bc77f28e521302f3bcc2043ebeef1219f3772965f0805cd0186efd85dce4a5cd"
+    },
+    "src/careermatch_wp3/explainability.py": {
+      "bytes": 925,
+      "sha256": "e9ecbe294bd68a41ed69d3255300116207a92b80d1ccae9838a5f448fd6f2a3d"
+    },
+    "src/careermatch_wp3/hybrid_matching.py": {
+      "bytes": 1532,
+      "sha256": "2bf468d77a1b5d36910450c9954ed0f87c9e0938072166968a9e90d7bdd5a589"
+    },
+    "src/careermatch_wp3/model_loader.py": {
+      "bytes": 2015,
+      "sha256": "01cce6a9300e596f8509d8e4a69aed4bd2e772ce0ba431b6f6de5fd5c3c6ce1f"
+    },
+    "src/careermatch_wp3/ranking_engine.py": {
+      "bytes": 1031,
+      "sha256": "ad1e4b64b91fe17db0fda050ca604c45c372b17fa40d1b0af11f2e340fbb7968"
+    },
+    "src/careermatch_wp3/ranking_metrics.py": {
+      "bytes": 2439,
+      "sha256": "d5d9ff407bebcf88fd507f2a06405b275e18841274e7571b4b5b097ae3fc0b9f"
+    },
+    "src/careermatch_wp3/resume_improvement.py": {
+      "bytes": 914,
+      "sha256": "d62f7b8c84bee55ebba3070e37c8d3efc2d9bbdd32ca75eec9e248a312347922"
+    },
+    "src/careermatch_wp3/score_normalization.py": {
+      "bytes": 799,
+      "sha256": "5e74770645470b9cfd4fda4babfff74b2d4490d5419ab34db0328922a5b058dc"
+    },
+    "src/careermatch_wp3/skill_gap.py": {
+      "bytes": 464,
+      "sha256": "bf2bc71d272bdcdb1a0f25e4163b0f509f813df3f57520b2740fd02227e49520"
+    },
+    "src/careermatch_wp3/skill_matching.py": {
+      "bytes": 3824,
+      "sha256": "da3401b66a9662cc3ed515a0fd79fd17fbdc00a42274162cec4f46dbadf62d5c"
+    },
+    "src/careermatch_wp3/weight_optimization.py": {
+      "bytes": 1405,
+      "sha256": "2bdaba5bcb986d709f62428431464fb911c256424de5f30072fb2bc295a8592f"
+    },
+    "src/careermatch_wp3/wp2_adapter.py": {
+      "bytes": 2402,
+      "sha256": "ea0cf8d1ce55262ed2135da708b012a01d08a24a20629bf5b005b061939581fc"
+    }
+  },
+  "verification": "Exact content and ordered upstream identity checks; no signature/authenticity guarantee beyond delivered trusted manifest"
+}

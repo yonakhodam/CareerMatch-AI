@@ -1,0 +1,47 @@
+{
+  "wp1_version": "1.0.0",
+  "wp2_version": "3.0.0",
+  "archives": [
+    {
+      "scope": "complete",
+      "bytes": 479986492,
+      "sha256": "bf74294e4f39d1140c03251d3e1fedadb89e59dbff4027e3bbe9939d693719c9",
+      "filename": "CareerMatch_Semantic_Matching_Final.zip"
+    },
+    {
+      "scope": "integration",
+      "bytes": 458951453,
+      "sha256": "e6fe6b8daba58e0611c855b3aff0c87957379be4035d16a05a3144bcd64d1dd6",
+      "filename": "CareerMatch_WP2_Integration_Handoff.zip"
+    }
+  ],
+  "runtime_files": {
+    "recommender.py": "8a2aec5f1cd15d1c21a3100587f8b28bd498d5bdce56555040037fd941aca690",
+    "wp1_adapter.py": "881355ebfedd488a9975185d357a640ef6d4da690675aee8a820b251d21c2d0f",
+    "artifacts/artifact_manifest.json": "c8019431142ea4d0303ca461bdf37279bd0373d2091f0d86cfc2cdb48a9da308",
+    "artifacts/config.json": "dd2c2291ec2e427be7378289c43a14b3d4c56aa66e3d14abab082b8f2398e991",
+    "artifacts/job_tfidf_ids.json": "daa1ac70b24cbf261b06521b6060d69bf1cef1bad0be33eb1bef456e67ccde8e",
+    "artifacts/job_embeddings_meta.json": "4c68e2c7169b38b103376a8361dd52cbe7bbb83d5b06a5e19d40cf05e55dc2d1",
+    "config/model_sources.json": "ab67c5271c5400314e571707380569ee7c410399df57bbb1b281a4d87818679f",
+    "results/candidate_split.csv": "47638d396f53246097b04cc6ac9392c4223f6977547deb2fe23f1c086c102780",
+    "config/wp1_dataset_manifest.json": "3ea25f310381e9cdb64d99b3c836b2f8c169267109642af7032082d70f8cf1d4",
+    "vendor/careermatch_wp1/data_cleaning.py": "937eab764675087b9f540be9f104abbe642c9e94aaa432be129cb408c05ec19e",
+    "vendor/careermatch_wp1/data_loader.py": "9424388ad73b05172751379785e29d44772c8d7af0b6189784de34ea19eff5bd",
+    "vendor/careermatch_wp1/data_pipeline.py": "5938f9f22fbde99a32bfb2be0890264462eaf0ecc51cf55e13a3885bb8f441ac",
+    "vendor/careermatch_wp1/data_validation.py": "7471861a4ca9a7f49986e8325ea62f0432fe435e21e4e036a829471b3ea69a5f",
+    "vendor/careermatch_wp1/provenance.py": "0086d052151f732bf84a357682856c5b9e723de8d3997b21b4f871f2d2f8f0cc",
+    "vendor/careermatch_wp1/reporting.py": "5ce026836c2c74c20c3b8cf2e98f00832fd01a02a4a7c0f01b0320f1c9059b31",
+    "vendor/careermatch_wp1/resume_parser.py": "d092fc9ea27e1d8b0591252072c2f6c664c7e2b83a2d512968775b243ec61c60",
+    "vendor/careermatch_wp1/skill_extraction.py": "dbfcab66d55b70e1fb06a952a192f67bae148900fc2e4c93668804478fdd81b0",
+    "vendor/careermatch_wp1/text_preprocessing.py": "fb845bf22cc3b278e8a5fceb5efe6bf3ef6d1503670c9c01a1afca8902b05e86",
+    "vendor/careermatch_wp1/__init__.py": "38bb03b34a3944b0ddad36ef08124ff302d0e39433de18de89738414c45a6157",
+    "vendor/careermatch_wp1/resources/preprocessing_config.json": "20cda16252bb953fd19a9689e358cf3d113babfafeeaa3236ee70cb17cfb2f93",
+    "vendor/careermatch_wp1/resources/resume_schema.json": "ef41fc48b05ca89f8a88e9fb254aa4186473a72dc41586189c8f303affecf7fc",
+    "vendor/careermatch_wp1/resources/skill_aliases.json": "7de7ac1f33212621ad2febafe80daa2a4c540553d7de8389868b6e34b0c3189e",
+    "vendor/careermatch_wp1/resources/skill_vocabulary.json": "a93b81c210d4fa7db683013e9cd8481d1fd4e3c8baa411fb64e9ce3c8dab3f0c"
+  },
+  "wp1_dataset_manifest_sha256": "3ea25f310381e9cdb64d99b3c836b2f8c169267109642af7032082d70f8cf1d4",
+  "wp1_job_table_sha256": "361442cf695aa28e1e49d857ae747b64a106ce5833eef69b8181ce8b26127825",
+  "job_order": "exact WP2 artifact row order",
+  "semantics": "WP2 operational TF-IDF .9/.1; optional pinned MiniLM cosine, no separate WP3 model"
+}

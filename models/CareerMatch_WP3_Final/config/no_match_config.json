@@ -1,0 +1,19 @@
+{
+  "source": "verified WP2 shared gate",
+  "configuration": {
+    "enabled": true,
+    "query_min": 0.025,
+    "job_min_absolute": 0.05,
+    "job_min_ratio": 0.65,
+    "skill_min": 1e-12,
+    "unknown_skill_min": 0.1,
+    "min_known_skills": 2
+  },
+  "policy": "Gate the same WP2 top100 TF-IDF candidate universe before WP3 topK; no padding, no invented confidence threshold",
+  "status_mapping": {
+    "ok": "MATCH",
+    "partial": "LOW_CONFIDENCE",
+    "no_match": "NO_MATCH",
+    "empty_model_query": "INSUFFICIENT_INFORMATION"
+  }
+}

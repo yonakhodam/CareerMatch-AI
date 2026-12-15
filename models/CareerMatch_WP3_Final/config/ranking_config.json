@@ -1,0 +1,10 @@
+{
+  "semantic_source": "wp2_tfidf",
+  "normalization": "train_ecdf",
+  "candidate_pool": null,
+  "top_k": 5,
+  "tie_break": "job_id lexical",
+  "version": "1.0.0",
+  "selected_validation_NDCG10": 0.13138331584536106,
+  "no_match": "unchanged verified WP2 gate applied before topK"
+}

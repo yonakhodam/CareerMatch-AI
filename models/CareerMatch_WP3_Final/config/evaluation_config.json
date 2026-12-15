@@ -1,0 +1,32 @@
+{
+  "protocol_version": 1,
+  "selection_population": "validation only",
+  "normalization_fit_population": "train only, deterministic catalog subsample",
+  "metrics": "observed-positive agreement only; grade0=unobserved, never confirmed negative",
+  "ks": [
+    1,
+    3,
+    5,
+    10,
+    20
+  ],
+  "mrr_depth": 20,
+  "bootstrap": "paired exact-query cluster, seed42,500 draws",
+  "tie_policy": "score descending, job_id lexical ascending",
+  "test_exposure": "WP2 and historical WP3 Test previously observed; no pristine holdout claim",
+  "human_labels": "No completed independently adjudicated annotations supplied",
+  "candidate_universe": "all 1167 jobs, including unseen candidate/job associations",
+  "abstention": "unchanged verified WP2 gate; ranking evaluated before and after gate separately",
+  "normalization_alternatives": [
+    "identity",
+    "train_ecdf"
+  ],
+  "selection": "Max validation NDCG@10; deterministic simpler/identity tie break within 1e-10; freeze JSON and hash before Test",
+  "no_match_change": "No WP3 threshold optimization; reuse exact WP2 gate",
+  "numerical_normalization_amendment": {
+    "reason": "Observed scalar/sparse-batch roundoff around1e-16 crossed ECDF knots and changed fused scores by~0.0001",
+    "correction": "Round only ECDF inputs and reference knots to12 decimal places consistently; retain raw float64 components unchanged",
+    "selection": "Engineering numerical correction, no Test labels or Test quality metrics used to choose precision or weights. Repeat the same predeclared Validation-only search, freeze before Test.",
+    "scope": "Historical Test remains exposed; no independent holdout claim"
+  }
+}

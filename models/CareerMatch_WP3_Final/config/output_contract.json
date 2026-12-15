@@ -1,0 +1,43 @@
+{
+  "type": "object",
+  "required": [
+    "status",
+    "model_version",
+    "recommendations",
+    "warnings",
+    "n_returned"
+  ],
+  "properties": {
+    "status": {
+      "enum": [
+        "MATCH",
+        "LOW_CONFIDENCE",
+        "NO_MATCH",
+        "INSUFFICIENT_INFORMATION"
+      ]
+    },
+    "model_version": {
+      "type": "string"
+    },
+    "recommendations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "job_id",
+          "hybrid_score",
+          "component_contributions",
+          "skill_gap",
+          "explanation"
+        ]
+      }
+    },
+    "warnings": {
+      "type": "array"
+    },
+    "n_returned": {
+      "type": "integer",
+      "minimum": 0
+    }
+  }
+}

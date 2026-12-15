@@ -1,0 +1,11 @@
+{
+  "source": "exact frozen WP2 split, unchanged",
+  "sha256": "47638d396f53246097b04cc6ac9392c4223f6977547deb2fe23f1c086c102780",
+  "counts": {
+    "train": 6700,
+    "validation": 1425,
+    "test": 1419
+  },
+  "candidate_count": 9544,
+  "ordered_candidate_ids_sha256": "f30b426aec95bb8b2497b8787884686d6b116bff1fb39a50fe6ec2c775d09884"
+}

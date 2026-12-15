@@ -1,0 +1,38 @@
+{
+  "config_version": 3,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "cross_encoder_model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+  "embedding_batch_size": 64,
+  "chunk_overlap_tokens": 32,
+  "chunk_max_chunks": 24,
+  "ce_query_max_tokens": 160,
+  "ce_doc_max_tokens": 340,
+  "ce_max_length": 512,
+  "ce_batch_size": 32,
+  "top_k": 5,
+  "final_model": {
+    "method": "tfidf",
+    "use_cross_encoder": false,
+    "word_weight": 0.9,
+    "rrf_k": 60,
+    "candidate_pool": 100
+  },
+  "hybrid_experiment": {
+    "word_weight": 1.0,
+    "rrf_k": 10,
+    "candidate_pool": 20
+  },
+  "no_match": {
+    "enabled": true,
+    "query_min": 0.025,
+    "job_min_absolute": 0.05,
+    "job_min_ratio": 0.65,
+    "skill_min": 1e-12,
+    "unknown_skill_min": 0.1,
+    "min_known_skills": 2
+  },
+  "library_versions": {
+    "scikit-learn": "1.7.2",
+    "numpy": "2.4.2"
+  }
+}

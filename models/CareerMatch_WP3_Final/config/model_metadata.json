@@ -1,0 +1,39 @@
+{
+  "version": "1.0.0",
+  "selected": {
+    "selected_variant": "wp2_tfidf|train_ecdf|retrieval0.90",
+    "weights": {
+      "semantic": 0.9,
+      "skill": 0.09999999999999998,
+      "experience": 0.0,
+      "education": 0.0
+    },
+    "ranking": {
+      "semantic_source": "wp2_tfidf",
+      "normalization": "train_ecdf",
+      "candidate_pool": null,
+      "top_k": 5,
+      "tie_break": "job_id lexical",
+      "version": "1.0.0",
+      "selected_validation_NDCG10": 0.13138331584536106,
+      "no_match": "unchanged verified WP2 gate applied before topK"
+    },
+    "validation_objective": 0.13138331584536106,
+    "frozen_before_test": true,
+    "protocol_sha256": "3be0a44e535cfc90f15685b35d7d3f26d264e6c5f38db60443e3ee586e2b893e",
+    "normalization_sha256": "cc2e3d5f223d3b723b5ecc5fcf8c1b7a38f2b9be7a8555b28847344ef2e9bb51",
+    "split_sha256": "47638d396f53246097b04cc6ac9392c4223f6977547deb2fe23f1c086c102780",
+    "qualification_components": "All source candidate experience/education unknown; their independent predictive utility is not identifiable. Selected zero weights are a missing-evidence decision, not proof of no utility.",
+    "label_interpretation": "Optimization fits source observed-association agreement, not independent human relevance; circularity risk acknowledged"
+  },
+  "counts": {
+    "resumes": 9544,
+    "jobs": 1167,
+    "observed_associations": 122560,
+    "possible_pairs": 11137848
+  },
+  "upstream_model": "unchanged verified WP2; no WP3 weight downloads/training",
+  "dataset_provenance": "Observed association grades are evaluation-only; no target-derived operational feature",
+  "normalization_fit_candidates": 256,
+  "configuration_id": "dbb920c2de4b68651006"
+}
