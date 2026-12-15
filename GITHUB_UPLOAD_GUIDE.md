@@ -1,0 +1,3 @@
+# Private browser upload
+
+Create an empty private CareerMatch-AI repository only with team permission. Use the clean source ZIP, never a restored installation. Use Add file > Upload files and drag the contents into the repository root in two commits, first all entries except models, then the models folder. Preserve dotfiles and subdirectories. Hidden files rejected by the browser must be created with Add file > Create new file using the exact path and text. Check .github/workflows/check.yml and both .env.example files. Download ZIP from Code, extract it, verify_runtime.py after restoration and run the Windows scripts. See the accompanying GITHUB_UPLOAD_GUIDE_FA.md for the complete list. Never upload runtime or research archives.

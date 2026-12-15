@@ -1,0 +1,391 @@
+{
+  "config": "dbb920c2de4b68651006",
+  "source": {
+    "models/CareerMatch_WP2/artifacts/config.json": [
+      918,
+      "dd2c2291ec2e427be7378289c43a14b3d4c56aa66e3d14abab082b8f2398e991"
+    ],
+    "models/CareerMatch_WP2/embedding_generator.py": [
+      153,
+      "84421687f29ac9b46ee8a70ee5dd668015333472118b97765e2938b7c920800d"
+    ],
+    "models/CareerMatch_WP2/evaluation.py": [
+      2123,
+      "44c6799f48db6ed6995fffed79c37477abfaed688bb2efd07e53247f2cd5b6fe"
+    ],
+    "models/CareerMatch_WP2/licenses/Apache-2.0.txt": [
+      11358,
+      "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    ],
+    "models/CareerMatch_WP2/licenses/MODEL_NOTICE.md": [
+      596,
+      "39f41f0e94cca1762104a7017cce25b762f4076aa5b26d4971df43c20f15e4ba"
+    ],
+    "models/CareerMatch_WP2/model_loader.py": [
+      142,
+      "6d3ef8578f53fb2de9e3af8b0190c0005a801e0dddee764828c288093d322c02"
+    ],
+    "models/CareerMatch_WP2/ranking_engine.py": [
+      164,
+      "aa438c2498bf290bdade1f1b8b6fae748b88eada0a50d8a6e71eb9c8acd4912b"
+    ],
+    "models/CareerMatch_WP2/recommender.py": [
+      57030,
+      "8a2aec5f1cd15d1c21a3100587f8b28bd498d5bdce56555040037fd941aca690"
+    ],
+    "models/CareerMatch_WP2/requirements-lock.txt": [
+      440,
+      "0539001de06c6b7351e00046491443e591328d5fd20e2fd7e8b42fdfd7fd1048"
+    ],
+    "models/CareerMatch_WP2/requirements-neural-lock.txt": [
+      941,
+      "ca72db00c6cc1b73888832dfd2c1d0044e450f69a0b007284105d413fb0f8974"
+    ],
+    "models/CareerMatch_WP2/reranker.py": [
+      1935,
+      "aacc5aa6d646725d15a57a2fd8cfa2888f72ec861956e5135a07d4a5039ab668"
+    ],
+    "models/CareerMatch_WP2/score_normalization.py": [
+      148,
+      "30366fc71a403c9c738eaff5231f6dff630549ae33f1088af32134d873254909"
+    ],
+    "models/CareerMatch_WP2/semantic_model.py": [
+      123,
+      "31ef60e7fafba449e752d71ac54b77b3942baf8119ee975730a97ae91c1c623a"
+    ],
+    "models/CareerMatch_WP2/tfidf_model.py": [
+      118,
+      "769cbe4aedfd4e809e02410571da45693a6e8bac7d51d2bef11df4a957abef5e"
+    ],
+    "models/CareerMatch_WP2/vendor/careermatch_wp1/__init__.py": [
+      170,
+      "38bb03b34a3944b0ddad36ef08124ff302d0e39433de18de89738414c45a6157"
+    ],
+    "models/CareerMatch_WP2/vendor/careermatch_wp1/data_cleaning.py": [
+      1507,
+      "937eab764675087b9f540be9f104abbe642c9e94aaa432be129cb408c05ec19e"
+    ],
+    "models/CareerMatch_WP2/vendor/careermatch_wp1/data_loader.py": [
+      948,
+      "9424388ad73b05172751379785e29d44772c8d7af0b6189784de34ea19eff5bd"
+    ],
+    "models/CareerMatch_WP2/vendor/careermatch_wp1/data_pipeline.py": [
+      10957,
+      "5938f9f22fbde99a32bfb2be0890264462eaf0ecc51cf55e13a3885bb8f441ac"
+    ],
+    "models/CareerMatch_WP2/vendor/careermatch_wp1/data_validation.py": [
+      5309,
+      "7471861a4ca9a7f49986e8325ea62f0432fe435e21e4e036a829471b3ea69a5f"
+    ],
+    "models/CareerMatch_WP2/vendor/careermatch_wp1/provenance.py": [
+      4177,
+      "0086d052151f732bf84a357682856c5b9e723de8d3997b21b4f871f2d2f8f0cc"
+    ],
+    "models/CareerMatch_WP2/vendor/careermatch_wp1/reporting.py": [
+      13037,
+      "5ce026836c2c74c20c3b8cf2e98f00832fd01a02a4a7c0f01b0320f1c9059b31"
+    ],
+    "models/CareerMatch_WP2/vendor/careermatch_wp1/resume_parser.py": [
+      12765,
+      "d092fc9ea27e1d8b0591252072c2f6c664c7e2b83a2d512968775b243ec61c60"
+    ],
+    "models/CareerMatch_WP2/vendor/careermatch_wp1/skill_extraction.py": [
+      5498,
+      "dbfcab66d55b70e1fb06a952a192f67bae148900fc2e4c93668804478fdd81b0"
+    ],
+    "models/CareerMatch_WP2/vendor/careermatch_wp1/text_preprocessing.py": [
+      1096,
+      "fb845bf22cc3b278e8a5fceb5efe6bf3ef6d1503670c9c01a1afca8902b05e86"
+    ],
+    "models/CareerMatch_WP2/wp1_adapter.py": [
+      3725,
+      "881355ebfedd488a9975185d357a640ef6d4da690675aee8a820b251d21c2d0f"
+    ],
+    "models/CareerMatch_WP3_Final/config/artifact_manifest.json": [
+      5120,
+      "7340ffbbcfeab8d5eae4f07eda79573bd5edbb07fa93b1bc988367c6857bd354"
+    ],
+    "models/CareerMatch_WP3_Final/config/evaluation_config.json": [
+      1698,
+      "3be0a44e535cfc90f15685b35d7d3f26d264e6c5f38db60443e3ee586e2b893e"
+    ],
+    "models/CareerMatch_WP3_Final/config/evaluation_split_manifest.json": [
+      349,
+      "1b622a76dde4bfa29eb485b5d15afd6ee1a5d2824ac35f10dc76e1c18f0dbf7d"
+    ],
+    "models/CareerMatch_WP3_Final/config/hybrid_weights.json": [
+      99,
+      "1bc4d09e3b49f0d0f794032c04c40c5aa71ff8b506ed51473899da4be0d32b1a"
+    ],
+    "models/CareerMatch_WP3_Final/config/input_contract.json": [
+      676,
+      "e08c54825ed4af8d00bb9f1655fe6f4463efd518164f3834162722ac6618e150"
+    ],
+    "models/CareerMatch_WP3_Final/config/model_metadata.json": [
+      1746,
+      "e1188124ab06313c01fbde4b4c8939e2455f441faa502684bd9bac2966f10b14"
+    ],
+    "models/CareerMatch_WP3_Final/config/no_match_config.json": [
+      555,
+      "9371fcab92292aad4b5009f3498122a984ec4dec42dda9a9d5e4e2fd507bdc8f"
+    ],
+    "models/CareerMatch_WP3_Final/config/output_contract.json": [
+      782,
+      "a9adc97d337f314036054044152139041e897249b2ee4b917062eaa024898320"
+    ],
+    "models/CareerMatch_WP3_Final/config/ranking_config.json": [
+      291,
+      "7da8ab0641b9ead49af61ce701c57e724200e5e7d1c662b98b687834021815a5"
+    ],
+    "models/CareerMatch_WP3_Final/config/wp1_wp2_compatibility.json": [
+      3486,
+      "20165a066d53411baadf0e2f08a2a2507c3d00bb5be5ace6241852b47beb88cf"
+    ],
+    "models/CareerMatch_WP3_Final/requirements-lock.txt": [
+      440,
+      "0539001de06c6b7351e00046491443e591328d5fd20e2fd7e8b42fdfd7fd1048"
+    ],
+    "models/CareerMatch_WP3_Final/requirements-neural-lock.txt": [
+      941,
+      "ca72db00c6cc1b73888832dfd2c1d0044e450f69a0b007284105d413fb0f8974"
+    ],
+    "models/CareerMatch_WP3_Final/src/careermatch_wp3/__init__.py": [
+      314,
+      "0072d7eb208cef03d6b9c1165062a80dcae58a67b08f776c390daafb19e41406"
+    ],
+    "models/CareerMatch_WP3_Final/src/careermatch_wp3/ablation_study.py": [
+      587,
+      "534d46bb81a0f6f92b14c2811e72cd0e7ef31148d758e667f4d8b431f31c0702"
+    ],
+    "models/CareerMatch_WP3_Final/src/careermatch_wp3/career_match.py": [
+      10039,
+      "f1fef698297e16217bfb0c2a9a14e815cb56b747a350043be76677ee5b634564"
+    ],
+    "models/CareerMatch_WP3_Final/src/careermatch_wp3/education_matching.py": [
+      1116,
+      "12a864d220212445fb5e70504dff7204b495bca69974f8464e0d64bbd864eb40"
+    ],
+    "models/CareerMatch_WP3_Final/src/careermatch_wp3/error_analysis.py": [
+      671,
+      "0084af27ed56056c01e68f64c270f541d0c2424c98a61c69bea50f01ec0b4958"
+    ],
+    "models/CareerMatch_WP3_Final/src/careermatch_wp3/evaluation.py": [
+      1728,
+      "42efa531df098dabedac474effdb52f3f6fdc6ef71322a35b286ac9408f36e80"
+    ],
+    "models/CareerMatch_WP3_Final/src/careermatch_wp3/experience_matching.py": [
+      1159,
+      "bc77f28e521302f3bcc2043ebeef1219f3772965f0805cd0186efd85dce4a5cd"
+    ],
+    "models/CareerMatch_WP3_Final/src/careermatch_wp3/explainability.py": [
+      925,
+      "e9ecbe294bd68a41ed69d3255300116207a92b80d1ccae9838a5f448fd6f2a3d"
+    ],
+    "models/CareerMatch_WP3_Final/src/careermatch_wp3/hybrid_matching.py": [
+      1532,
+      "2bf468d77a1b5d36910450c9954ed0f87c9e0938072166968a9e90d7bdd5a589"
+    ],
+    "models/CareerMatch_WP3_Final/src/careermatch_wp3/model_loader.py": [
+      2015,
+      "01cce6a9300e596f8509d8e4a69aed4bd2e772ce0ba431b6f6de5fd5c3c6ce1f"
+    ],
+    "models/CareerMatch_WP3_Final/src/careermatch_wp3/ranking_engine.py": [
+      1031,
+      "ad1e4b64b91fe17db0fda050ca604c45c372b17fa40d1b0af11f2e340fbb7968"
+    ],
+    "models/CareerMatch_WP3_Final/src/careermatch_wp3/ranking_metrics.py": [
+      2439,
+      "d5d9ff407bebcf88fd507f2a06405b275e18841274e7571b4b5b097ae3fc0b9f"
+    ],
+    "models/CareerMatch_WP3_Final/src/careermatch_wp3/resume_improvement.py": [
+      914,
+      "d62f7b8c84bee55ebba3070e37c8d3efc2d9bbdd32ca75eec9e248a312347922"
+    ],
+    "models/CareerMatch_WP3_Final/src/careermatch_wp3/score_normalization.py": [
+      799,
+      "5e74770645470b9cfd4fda4babfff74b2d4490d5419ab34db0328922a5b058dc"
+    ],
+    "models/CareerMatch_WP3_Final/src/careermatch_wp3/skill_gap.py": [
+      464,
+      "bf2bc71d272bdcdb1a0f25e4163b0f509f813df3f57520b2740fd02227e49520"
+    ],
+    "models/CareerMatch_WP3_Final/src/careermatch_wp3/skill_matching.py": [
+      3824,
+      "da3401b66a9662cc3ed515a0fd79fd17fbdc00a42274162cec4f46dbadf62d5c"
+    ],
+    "models/CareerMatch_WP3_Final/src/careermatch_wp3/weight_optimization.py": [
+      1405,
+      "2bdaba5bcb986d709f62428431464fb911c256424de5f30072fb2bc295a8592f"
+    ],
+    "models/CareerMatch_WP3_Final/src/careermatch_wp3/wp2_adapter.py": [
+      2402,
+      "ea0cf8d1ce55262ed2135da708b012a01d08a24a20629bf5b005b061939581fc"
+    ]
+  },
+  "assets": {
+    "models/CareerMatch_WP2/artifacts/artifact_manifest.json": [
+      7300,
+      "c8019431142ea4d0303ca461bdf37279bd0373d2091f0d86cfc2cdb48a9da308"
+    ],
+    "models/CareerMatch_WP2/artifacts/job_embedding_ids.json": [
+      16588,
+      "e715ae3b0dcc37c85ad93a5b1c01e0488b6ddc6dbcb6399e0b81d561d44ef67f"
+    ],
+    "models/CareerMatch_WP2/artifacts/job_embeddings.npy": [
+      1792640,
+      "e18979dd6978f7e87b4cef0e830a36ff54ea5e6a8ff8708012241395045bd722"
+    ],
+    "models/CareerMatch_WP2/artifacts/job_embeddings_meta.json": [
+      1565,
+      "4c68e2c7169b38b103376a8361dd52cbe7bbb83d5b06a5e19d40cf05e55dc2d1"
+    ],
+    "models/CareerMatch_WP2/artifacts/job_tfidf_ids.json": [
+      16629,
+      "daa1ac70b24cbf261b06521b6060d69bf1cef1bad0be33eb1bef456e67ccde8e"
+    ],
+    "models/CareerMatch_WP2/artifacts/jobs.csv": [
+      5227380,
+      "17065a7636d5676524070bbaad073475fb65e500b4146c3d810a5c3314083e26"
+    ],
+    "models/CareerMatch_WP2/artifacts/models/cross_encoder/README.md": [
+      3673,
+      "7c0ec39941d0d1d766ccde671f592971d82fe45b7eea550a80d1ea864ebc3baa"
+    ],
+    "models/CareerMatch_WP2/artifacts/models/cross_encoder/config.json": [
+      794,
+      "380e02c93f431831be65d99a4e7e5f67c133985bf2e77d9d4eba46847190bacc"
+    ],
+    "models/CareerMatch_WP2/artifacts/models/cross_encoder/model.safetensors": [
+      90870598,
+      "821d1aa69520101d6e0737f78a042ae25b19e5cb9160701909d10434f4aeb0ae"
+    ],
+    "models/CareerMatch_WP2/artifacts/models/cross_encoder/special_tokens_map.json": [
+      132,
+      "3c3507f36dff57bce437223db3b3081d1e2b52ec3e56ee55438193ecb2c94dd6"
+    ],
+    "models/CareerMatch_WP2/artifacts/models/cross_encoder/tokenizer.json": [
+      711396,
+      "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66"
+    ],
+    "models/CareerMatch_WP2/artifacts/models/cross_encoder/tokenizer_config.json": [
+      1330,
+      "a5c2e5a7b1a29a0702cd28c08a399b5ecc110c263009d17f7e3b415f25905fd8"
+    ],
+    "models/CareerMatch_WP2/artifacts/models/cross_encoder/vocab.txt": [
+      231508,
+      "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+    ],
+    "models/CareerMatch_WP2/artifacts/models/embedding/1_Pooling/config.json": [
+      190,
+      "4be450dde3b0273bb9787637cfbd28fe04a7ba6ab9d36ac48e92b11e350ffc23"
+    ],
+    "models/CareerMatch_WP2/artifacts/models/embedding/README.md": [
+      10502,
+      "dcd602d2fd35c203a247304a06fec6654a12f7941b739f9221a064fe8dc3b7f0"
+    ],
+    "models/CareerMatch_WP2/artifacts/models/embedding/config.json": [
+      612,
+      "953f9c0d463486b10a6871cc2fd59f223b2c70184f49815e7efbcab5d8908b41"
+    ],
+    "models/CareerMatch_WP2/artifacts/models/embedding/config_sentence_transformers.json": [
+      116,
+      "061ca9d39661d6c6d6de5ba27f79a1cd5770ea247f8d46412a68a498dc5ac9f3"
+    ],
+    "models/CareerMatch_WP2/artifacts/models/embedding/data_config.json": [
+      39265,
+      "32edcb108fc2516b920734a862ae0692bcae1c5d45d5f8d972cb0d53434a4c54"
+    ],
+    "models/CareerMatch_WP2/artifacts/models/embedding/model.safetensors": [
+      90868376,
+      "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db"
+    ],
+    "models/CareerMatch_WP2/artifacts/models/embedding/modules.json": [
+      349,
+      "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf"
+    ],
+    "models/CareerMatch_WP2/artifacts/models/embedding/sentence_bert_config.json": [
+      53,
+      "fc1993fde0a95c24ec6c022539d41cf6e2f7c9721e5415d6fb6897472a9cd4b7"
+    ],
+    "models/CareerMatch_WP2/artifacts/models/embedding/special_tokens_map.json": [
+      112,
+      "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3"
+    ],
+    "models/CareerMatch_WP2/artifacts/models/embedding/tokenizer.json": [
+      466247,
+      "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037"
+    ],
+    "models/CareerMatch_WP2/artifacts/models/embedding/tokenizer_config.json": [
+      350,
+      "acb92769e8195aabd29b7b2137a9e6d6e25c476a4f15aa4355c233426c61576b"
+    ],
+    "models/CareerMatch_WP2/artifacts/models/embedding/vocab.txt": [
+      231508,
+      "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+    ],
+    "models/CareerMatch_WP2/artifacts/tfidf_char.joblib": [
+      2104255,
+      "336a5da7934485e032694fdf256575a10845cfd567444d6c1098990a6736db90"
+    ],
+    "models/CareerMatch_WP2/artifacts/tfidf_jobs_char.npz": [
+      25917250,
+      "a31572ca0f303b26098828ade0aac8f83b144f2f63c0476076b9b3b24c78cfc3"
+    ],
+    "models/CareerMatch_WP2/artifacts/tfidf_jobs_word.npz": [
+      4609901,
+      "b5d134c43bf70a52bf53c35332b31422ed3b63d1eccc81541d6bfd6445a41f30"
+    ],
+    "models/CareerMatch_WP2/artifacts/tfidf_word.joblib": [
+      2928615,
+      "44bf5fef937903d6dd586ff97c6dca178a392ec363864fe55532d4e966279113"
+    ],
+    "models/CareerMatch_WP2/config/model_sources.json": [
+      1053,
+      "ab67c5271c5400314e571707380569ee7c410399df57bbb1b281a4d87818679f"
+    ],
+    "models/CareerMatch_WP2/config/wp1_dataset_manifest.json": [
+      12111,
+      "3ea25f310381e9cdb64d99b3c836b2f8c169267109642af7032082d70f8cf1d4"
+    ],
+    "models/CareerMatch_WP2/results/candidate_split.csv": [
+      1233577,
+      "47638d396f53246097b04cc6ac9392c4223f6977547deb2fe23f1c086c102780"
+    ],
+    "models/CareerMatch_WP2/vendor/careermatch_wp1/resources/preprocessing_config.json": [
+      267,
+      "20cda16252bb953fd19a9689e358cf3d113babfafeeaa3236ee70cb17cfb2f93"
+    ],
+    "models/CareerMatch_WP2/vendor/careermatch_wp1/resources/resume_schema.json": [
+      2833,
+      "ef41fc48b05ca89f8a88e9fb254aa4186473a72dc41586189c8f303affecf7fc"
+    ],
+    "models/CareerMatch_WP2/vendor/careermatch_wp1/resources/skill_aliases.json": [
+      313,
+      "7de7ac1f33212621ad2febafe80daa2a4c540553d7de8389868b6e34b0c3189e"
+    ],
+    "models/CareerMatch_WP2/vendor/careermatch_wp1/resources/skill_vocabulary.json": [
+      209206,
+      "a93b81c210d4fa7db683013e9cd8481d1fd4e3c8baa411fb64e9ce3c8dab3f0c"
+    ],
+    "models/CareerMatch_WP3_Final/config/score_normalization_config.json": [
+      41457,
+      "cc2e3d5f223d3b723b5ecc5fcf8c1b7a38f2b9be7a8555b28847344ef2e9bb51"
+    ],
+    "models/CareerMatch_WP3_Final/config/skill_matching_config.json": [
+      179821,
+      "d2eeae90543c7390e9b61ea7932480a0a6b53544a84c18c51d0423bffb6eed56"
+    ],
+    "models/CareerMatch_WP3_Final/data/job_ids.json": [
+      19842,
+      "40d11b62713b52351cbd47ea6bba110f31e60d21a87f9e433becaee3681e0da2"
+    ],
+    "models/CareerMatch_WP3_Final/data/job_profiles.json": [
+      15954845,
+      "1a57a68dd8de7e8210dca765bdfc927f4e349bbc7967fb53bd28a6770a619f98"
+    ]
+  },
+  "original_manifests": {
+    "CareerMatch_WP2": "faa64865d80cb16a73d98ec77723c43d1014fbe6bebd61108fe12d791da6978d",
+    "CareerMatch_WP3_Final": "f0136775ea571b4a8527cb0b01c8fa2b937aa1417500d61f98aa92b30de32d1a"
+  }
+}

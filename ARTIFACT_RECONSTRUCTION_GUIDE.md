@@ -1,0 +1,7 @@
+# Offline model restoration
+
+The only model package is CareerMatch_AI_Runtime_Artifacts.zip. Verify the trusted delivery SHA256 before use. Place it next to restore_runtime.bat or in packages/. Do not unpack it yourself. Run restore_runtime.bat and py -3.12 verify_runtime.py from this directory. Remove the ZIP from the repository folder before any browser upload. Keep a separate backup.
+
+Both metadata files are pinned in verify_runtime.py. The index authenticates the ZIP. Each of the 40 payloads has a size and SHA256 in RUNTIME_ARTIFACT_MANIFEST.json. The script checks source hashes, rejects unsafe or extra paths and links, stages missing entries, writes exclusively and checks final bytes, cross-version pins and row IDs. Repeating leaves matching files intact. If a mismatch occurs, keep the conflicting copy for investigation and extract clean source into a different folder. Never load untrusted joblib files.
+
+The previous adapter checked every upstream research file too. The new startup checks the pinned operational subset instead. Both upstream runtime verifiers still run. The two neural models and tokenizers are required by the original WP2 artifact manifest even when not scored. The split CSV is pinned by WP3. Neural inference is outside the standard demo. No prediction tables, query dataset or duplicate legacy matrices are needed. Full upstream regression tests remain in the private evidence package. Metadata pins detect accidental changes, not malicious replacement of the entire distribution.

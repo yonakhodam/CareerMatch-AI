@@ -1,0 +1,9 @@
+# Boundaries
+
+* Trusted local demo. No public hosting, multi-user authentication, hostile-document sandbox, hard OS memory cap, guaranteed forensic erasure or crash recovery. A force-killed process can leave OS temporary files. Browser history, downloads and original files are outside app cleanup. Use only synthetic or authorized files.
+* 4 MiB per body, 30,000 characters, 30 PDF pages, 500 DOCX entries and 16 MB expanded, 18 s parsing. The UI cancels after 35 s. A running CPU inference may finish after a client disconnects. No OCR. Tables and layout can lose formatting. Macro or embedded binary documents may be rejected. English Skills sections work best. Persian interface and Unicode input do not establish Persian model validity.
+* English and Persian controls, original English job content, technical warnings, evidence JSON and chart labels. Other historical dictionaries and administrative pages are archived. Original frontend required a configured Postgres installation and site settings, so no live before screenshot was captured. Baseline fingerprints are in research/manifests. Keyboard checks are smoke tests, not a full accessibility audit.
+* No independent human labels, no verified distribution rights, no new training, no local GPU measurements. Original raw CSVs are absent. See research/evidence/RAW_SOURCE_RESTORATION.md. The optional neural tests require additional dependencies. The browser test blocks off-origin page requests. Socket guards cover upstream acceptance. No system-wide firewall or physically disconnected installation test.
+
+
+Archive references to research/inputs, research/evidence, research/manifests, reports and original sources identify the private baseline release. Aggregate tables for v1 live under research/wp2 and research/wp3. The v1 packaging, verification and framework update were assisted by OpenAI Codex.
